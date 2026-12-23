@@ -3,6 +3,7 @@ const vec3 = @import("vec3.zig");
 const quat = @import("quat.zig");
 
 // you have no idea how hard it is to code this at 12 in the night. my math isn't mathing anymore. fuck me, honestly.
+// I'll probably rewrite this to a general purpose Matrix function and then have Mat4 be an instance of it, but not tonight. it'll probably be easier tomorrow.
 
 pub const Mat4 = struct {
     // Column-major layout: index = col * 4 + row
