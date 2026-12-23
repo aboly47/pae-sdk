@@ -1,0 +1,3 @@
+zig-pkg
+*.tar.gz
+.zig-cache
